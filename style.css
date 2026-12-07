@@ -1,0 +1,277 @@
+
+/* Basic styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #F6F4FF;
+    color: #14123A;
+    font: 16px "Segoe UI", sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: "Trebuchet MS", sans-serif;
+    line-height: 1.2;
+    margin: 0;
+}
+
+/* Main container */
+.wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+header {
+    border-bottom: 1px solid rgba(20, 18, 58, 0.16);
+}
+
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo i {
+    color: #4B3BFF;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #55527F;
+}
+
+nav a:hover {
+    color: #14123A;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #4B3BFF;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+}
+
+nav .btn {
+    color: white;
+    padding: 10px 20px;
+}
+
+/* Hero section */
+.hero {
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 80px);
+    max-width: 15ch;
+}
+
+.hero p {
+    max-width: 52ch;
+    color: #55527F;
+    font-size: 20px;
+    margin: 28px 0 40px;
+}
+
+.hero .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.hint {
+    color: #55527F;
+}
+
+/* Sections */
+section {
+    padding: 80px 0;
+    border-top: 1px solid rgba(20, 18, 58, 0.16);
+}
+
+section h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    margin-bottom: 48px;
+    max-width: 20ch;
+}
+
+/* Services */
+.svc {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 24px 48px;
+    padding: 28px 0;
+    border-top: 1px solid rgba(20, 18, 58, 0.16);
+}
+
+.svc:last-child {
+    border-bottom: 1px solid rgba(20, 18, 58, 0.16);
+}
+
+.svc h3 {
+    font-size: 24px;
+}
+
+.svc p {
+    margin: 0;
+    color: #55527F;
+    max-width: 58ch;
+}
+
+/* Projects */
+.work {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.case {
+    background: #ECE8FF;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 3px;
+}
+
+.svc h3 a{
+  text-decoration: none;
+}
+
+.case:hover{
+  background: linear-gradient( #ECE8FF, #D8D3F0);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+.case h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.case p {
+    margin: 0;
+    color: #55527F;
+}
+
+.case b {
+    font-size: 42px;
+    color: #4B3BFF;
+}
+
+/* Contact form */
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+}
+
+.contact p {
+    color: #55527F;
+    max-width: 40ch;
+}
+
+.fields {
+    display: grid;
+    gap: 16px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid rgba(20, 18, 58, 0.16);
+    border-radius: 12px;
+    background: #ECE8FF;
+    color: #14123A;
+    font: inherit;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#ok {
+    margin: 0;
+    min-height: 1.6em;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid rgba(20, 18, 58, 0.16);
+    padding: 32px 0;
+    color: #55527F;
+    font-size: 15px;
+}
+
+footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Mobile design */
+@media (max-width: 760px) {
+    nav a:not(.btn) {
+        display: none;
+    }
+
+    .hero {
+        padding: 64px 0;
+    }
+
+    .svc,
+    .work,
+    .contact {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        gap: 32px;
+    }
+}

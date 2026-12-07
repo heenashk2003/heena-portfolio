@@ -1,0 +1,147 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heena - Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+
+
+</head>
+<body>
+<!--  <canvas id="glitter" aria-hidden="true"></canvas>  -->
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Heena<i>Portfolio</i></a>
+    <nav aria-label="Main">
+      <a href="#services">Projects</a>
+      <a href="#work">Work</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h2>Hi, I'm</h2>
+       <h1>Heena Shaikh</h1>
+      <h2> I build websites that bring ideas to life.</h2>
+    <p>I'm a web developer passionate about creating clean, responsive, and user-friendly websites. I enjoy turning ideas into meaningful digital experiences using HTML, CSS, JavaScript, PHP, and MySQL.
+
+I'm constantly learning, building, and exploring new technologies to create better web experiences.</p>
+    <div class="row">
+      <a class="btn" href="#services">Projects</a>
+      <span class="hint">&larr; View my projects</span>
+    </div>
+  </div>
+
+
+<section id="services">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <div class="svc">
+      <h3 ><a href="https://github.com/heenashk2003/online-grocery-shopping-system">Grocery Management System</a></h3>
+      <p>
+        A web-based grocery management application built
+        using PHP and MySQL, featuring product management,
+        category organization and database operations.
+      </p>
+    </div>
+
+    <div class="svc">
+      <h3><a href="https://github.com/heenashk2003/rock-paper-scissors">Rock Paper Scissors Game</a></h3>
+      <p>
+        An interactive browser game developed using HTML,
+        CSS and JavaScript, featuring user interactions,
+        game logic and score tracking.
+      </p>
+    </div>
+
+    <div class="svc">
+      <h3><a href="#">Learning Management System (Ongoing)</a></h3>
+      <p>
+        Developing a web-based learning platform using
+        Laravel, PHP and MySQL, with planned features for
+        course management, student enrollment, lessons
+        and learning progress tracking.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+  <section id="work">
+    <div class="wrap">
+      <h2>My Skills</h2>
+      <div class="work">
+        <article class="case">
+          <div><h3>HTML, CSS, JavaScript</h3></div>
+          
+        </article>
+         <article class="case">
+          <div><h3>PHP</h3></div>
+       
+        </article>
+         <article class="case">
+          <div><h3>Python</h3></div>
+         
+        </article>
+        <article class="case">
+          <div><h3>MySQL</h3></div>
+       
+        </article>
+      </div>
+    </div>
+  </section>
+
+ <section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Let’s connect</h2>
+      <p>
+        Have a question about my projects or a web development opportunity?
+        Send me a message and I’ll get back to you.
+      </p>
+    </div>
+
+   <form class="fields" id="contact-fields" action="send.php" method="POST">
+  <label>
+    Your name
+    <input name="name" id="name" autocomplete="name" required>
+  </label>
+
+  <label>
+    Your email
+    <input name="email" id="email" type="email" autocomplete="email" required>
+  </label>
+
+  <label>
+    Message
+    <textarea name="message" id="msg" required></textarea>
+  </label>
+
+  <button class="btn" type="submit">Send message</button>
+</form>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Heena Shaikh</span><span>heena.11012003@gmail.com | +91 8850160362</span></div>
+</footer>
+
+<script>
+/* Contact button: demo only. Connect it to your own backend or form service. */
+document.getElementById('send').addEventListener('click',function(){
+  var n=document.getElementById('name').value.trim(),e=document.getElementById('email').value.trim();
+  document.getElementById('ok').textContent=(n&&e)?'Thanks, '+n+'. We’ll reply within one business day.':'Add your name and email so we can reply.';
+});
+
+
+
+</script>
+</body>
+</html> 
